@@ -162,3 +162,32 @@ Developed as a full-stack AI-powered web application project.
 ---
 
 **Sahayak AI — Making Government Benefits Accessible to Everyone.**
+## Application Screenshots
+
+### User Interface
+
+**1. Login Page**
+
+![Login Page](screenshots/01-login.png)
+
+**2. User Dashboard**
+
+![User Dashboard](screenshots/02-user-dashboard.png)
+
+**3. Government Scheme Finder**
+
+![Scheme Finder](screenshots/03-scheme-finder.png)
+
+**4. Eligibility Checker**
+
+![Eligibility Checker](screenshots/04-eligibility-checker.png)
+
+**5. AI Assistant**
+
+![AI Assistant](screenshots/05-ai-assistant.png)
+
+### Admin Interface
+
+**6. Admin Dashboard**
+
+![Admin Dashboard](screenshots/06-admin-dashboard.png)

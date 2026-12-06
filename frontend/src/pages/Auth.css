@@ -590,3 +590,111 @@
     min-height: 49px;
   }
 }
+/* =========================================
+   LOGIN PAGE — FINAL POLISH
+========================================= */
+
+/* Main login card */
+
+.auth-page .auth-container {
+  max-width: 1080px;
+  min-height: 650px;
+  border-radius: 24px;
+  box-shadow: 0 22px 65px rgba(48, 38, 95, 0.13);
+}
+
+/* Welcome section */
+
+.auth-page .auth-left {
+  background: linear-gradient(
+    145deg,
+    #30265f,
+    #5141a5 60%,
+    #7968cc
+  );
+}
+
+.auth-page .auth-logo {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.10);
+  letter-spacing: 0.5px;
+}
+
+.auth-page .auth-illustration {
+  width: 115px;
+  height: 115px;
+  margin: 30px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 28px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  font-size: 65px;
+}
+
+/* Login form */
+
+.auth-page .auth-right {
+  padding: 55px 65px;
+}
+
+.auth-page .auth-form-container h2 {
+  font-size: 31px;
+  color: #30265f;
+}
+
+.auth-page .auth-subtitle {
+  margin-bottom: 32px;
+}
+
+/* Input fields */
+
+.auth-page .auth-form-container input {
+  height: 54px;
+  border-radius: 11px;
+  background: #faf9fe;
+}
+
+.auth-page .password-wrapper input {
+  padding-right: 80px;
+}
+
+/* Login button */
+
+.auth-page .auth-form-container .auth-submit {
+  min-height: 55px;
+  border-radius: 11px;
+  letter-spacing: 0.3px;
+}
+
+/* Account links */
+
+.auth-page .auth-switch {
+  margin-top: 30px;
+}
+
+.auth-page .back-home {
+  margin-top: 22px;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .auth-page .auth-container {
+    max-width: 650px;
+  }
+
+  .auth-page .auth-right {
+    padding: 40px 35px;
+  }
+}
+
+@media (max-width: 500px) {
+  .auth-page .auth-right {
+    padding: 30px 22px;
+  }
+}
