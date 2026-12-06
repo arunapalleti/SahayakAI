@@ -166,28 +166,10 @@ Developed as a full-stack AI-powered web application project.
 
 ### User Interface
 
-**1. Login Page**
-
-![Login Page](screenshots/01-login.png)
-
-**2. User Dashboard**
-
-![User Dashboard](screenshots/02-user-dashboard.png)
-
-**3. Government Scheme Finder**
-
-![Scheme Finder](screenshots/03-scheme-finder.png)
-
-**4. Eligibility Checker**
-
-![Eligibility Checker](screenshots/04-eligibility-checker.png)
-
-**5. AI Assistant**
-
-![AI Assistant](screenshots/05-ai-assistant.png)
-
-### Admin Interface
-
-**6. Admin Dashboard**
-
-![Admin Dashboard](screenshots/06-admin-dashboard.png)
+<img src="screenshots/01.login.png" width="100%">
+<img src="screenshots/02.user-dashbord.png.png" width="100%">
+<img src="screenshots/03.schme-finder.png.png" width="100%">
+<img src="screenshots/04.document-checklist.png" width="100%">
+<img src="screenshots/05.application-tracker.png" width="100%">
+<img src="screenshots/06.ai-assistant.png" width="100%">
+<img src="screenshots/07.admin-dashboard.png.png" width="100%">
