@@ -1,0 +1,433 @@
+/* =========================================
+   SAHAYAK AI — MIDNIGHT NAVY & ROYAL BLUE
+   Admin Dashboard
+========================================= */
+
+:root {
+  --admin-navy: #142b4a;
+  --admin-navy-dark: #0d1f37;
+  --admin-blue: #2864c5;
+  --admin-blue-light: #4b83e8;
+  --admin-pale: #eaf1fc;
+  --admin-bg: #f3f6fb;
+  --admin-white: #ffffff;
+  --admin-text: #1d2939;
+  --admin-muted: #718096;
+  --admin-border: #e3eaf3;
+  --admin-shadow: 0 8px 25px rgba(20, 43, 74, 0.07);
+}
+
+.admin-dashboard,
+.admin-dashboard * {
+  box-sizing: border-box;
+}
+
+.admin-dashboard {
+  min-height: 100vh;
+  padding: 42px;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(75, 131, 232, 0.09),
+      transparent 30%
+    ),
+    var(--admin-bg);
+  color: var(--admin-text);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.admin-header {
+  position: relative;
+  overflow: hidden;
+  padding: 42px 45px;
+  margin-bottom: 32px;
+  border-radius: 18px;
+  background: linear-gradient(
+    115deg,
+    var(--admin-navy-dark),
+    var(--admin-navy) 55%,
+    var(--admin-blue)
+  );
+  color: var(--admin-white);
+  box-shadow: 0 14px 32px rgba(20, 43, 74, 0.16);
+}
+
+.admin-header::before {
+  content: "";
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  right: 8%;
+  top: -170px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 30px rgba(255, 255, 255, 0.04),
+    0 0 0 65px rgba(255, 255, 255, 0.025);
+  pointer-events: none;
+}
+
+.admin-header h1 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  color: var(--admin-white);
+  font-size: clamp(27px, 3vw, 34px);
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+
+.admin-header p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #dce8fb;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.admin-navigation {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-bottom: 35px;
+}
+
+.admin-nav-button {
+  min-height: 47px;
+  padding: 13px 21px;
+  border: 1px solid var(--admin-border);
+  border-radius: 10px;
+  background: var(--admin-white);
+  color: var(--admin-navy);
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(20, 43, 74, 0.035);
+  transition: all 0.22s ease;
+}
+
+.admin-nav-button:hover {
+  background: var(--admin-pale);
+  border-color: #b8ccef;
+  color: var(--admin-blue);
+  transform: translateY(-2px);
+}
+
+.admin-nav-button.active {
+  background: var(--admin-navy);
+  border-color: var(--admin-navy);
+  color: var(--admin-white);
+  box-shadow: 0 6px 16px rgba(20, 43, 74, 0.18);
+}
+
+.admin-nav-button.active:hover {
+  background: var(--admin-blue);
+  border-color: var(--admin-blue);
+  color: var(--admin-white);
+}
+
+/* =========================================
+   STATISTICS GRID
+========================================= */
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* =========================================
+   STATISTIC CARDS
+========================================= */
+
+.admin-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 230px;
+  padding: 32px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background: var(--admin-white);
+  border: 1px solid var(--admin-border);
+  border-radius: 17px;
+  box-shadow: var(--admin-shadow);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.admin-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--admin-navy),
+    var(--admin-blue-light)
+  );
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+  border-color: #c6d7f1;
+  box-shadow: 0 15px 32px rgba(20, 43, 74, 0.12);
+}
+
+/* Icon */
+
+.admin-icon {
+  width: 66px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 19px;
+
+  background: var(--admin-pale);
+  color: var(--admin-blue);
+  border-radius: 17px;
+  font-size: 34px;
+}
+
+/* Card heading */
+
+.admin-card h3 {
+  margin: 0 0 12px;
+  color: var(--admin-muted);
+  font-size: 15px;
+  font-weight: 650;
+}
+
+/* Statistic number */
+
+.admin-card h2 {
+  margin: 0;
+  color: var(--admin-navy);
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+/* =========================================
+   CLICKABLE SCHEME CARD
+========================================= */
+
+.clickable-admin-card {
+  cursor: pointer;
+  outline: none;
+}
+
+.clickable-admin-card:hover {
+  border-color: var(--admin-blue-light);
+  box-shadow: 0 16px 35px rgba(40, 100, 197, 0.15);
+}
+
+.clickable-admin-card p {
+  margin: 12px 0 0;
+  color: var(--admin-blue);
+  font-size: 13px;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.clickable-admin-card:hover p {
+  color: var(--admin-navy-dark);
+}
+
+.clickable-admin-card:focus-visible {
+  outline: 3px solid var(--admin-blue-light);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.admin-dashboard button:focus-visible {
+  outline: 3px solid var(--admin-blue-light);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .admin-dashboard {
+    padding: 30px;
+  }
+
+  .admin-stats {
+    gap: 18px;
+  }
+
+  .admin-card {
+    padding: 28px 18px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 20px;
+  }
+
+  .admin-header {
+    padding: 30px 26px;
+    margin-bottom: 25px;
+  }
+
+  .admin-navigation {
+    gap: 10px;
+  }
+
+  .admin-nav-button {
+    flex: 1 1 180px;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .admin-card {
+    min-height: 195px;
+  }
+}
+
+@media (max-width: 450px) {
+  .admin-dashboard {
+    padding: 14px;
+  }
+
+  .admin-header {
+    padding: 25px 20px;
+    border-radius: 14px;
+  }
+
+  .admin-header h1 {
+    font-size: 25px;
+  }
+
+  .admin-header p {
+    font-size: 13px;
+  }
+
+  .admin-navigation {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-nav-button {
+    width: 100%;
+    flex: none;
+  }
+
+  .admin-card h2 {
+    font-size: 36px;
+  }
+}
+/* =========================================
+   PURPLE THEME — TEMPORARY PREVIEW
+========================================= */
+
+:root {
+  --admin-navy: #29265B;
+  --admin-navy-dark: #1D1A40;
+  --admin-blue: #5145A5;
+  --admin-blue-light: #7566D9;
+  --admin-pale: #F0EDFF;
+  --admin-bg: #F7F6FC;
+  --admin-white: #FFFFFF;
+  --admin-text: #29263D;
+  --admin-muted: #77738E;
+  --admin-border: #E8E5F4;
+}
+
+.admin-dashboard {
+  background:
+    radial-gradient(circle at top right, rgba(117,102,217,0.10), transparent 30%),
+    #F7F6FC;
+}
+
+.admin-header {
+  background: linear-gradient(
+    115deg,
+    #1D1A40,
+    #29265B 55%,
+    #5145A5
+  );
+}
+
+.admin-nav-button {
+  color: #29265B;
+}
+
+.admin-nav-button:hover {
+  background: #F0EDFF;
+  border-color: #C9C1F2;
+  color: #5145A5;
+}
+
+.admin-nav-button.active,
+.admin-nav-button.active:hover {
+  background: #29265B;
+  border-color: #29265B;
+  color: #FFFFFF;
+}
+
+.admin-card::before {
+  background: linear-gradient(90deg, #5145A5, #9589ED);
+}
+
+.admin-card:hover {
+  border-color: #C9C1F2;
+}
+
+.admin-icon {
+  background: #F0EDFF;
+  color: #5145A5;
+}
+
+.admin-card h2 {
+  color: #29265B;
+}
+
+.clickable-admin-card:hover {
+  border-color: #9589ED;
+  box-shadow: 0 16px 35px rgba(81,69,165,0.15);
+}
+
+.clickable-admin-card p {
+  color: #5145A5;
+}
+
+.clickable-admin-card:focus-visible {
+  outline-color: #7566D9;
+}
+
+.admin-dashboard button:focus-visible {
+  outline-color: #7566D9;
+}

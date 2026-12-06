@@ -1,0 +1,200 @@
+/* =========================================
+   SAHAYAK AI — PREMIUM PURPLE THEME
+   Admin Add Scheme Form
+========================================= */
+
+:root {
+  --form-purple-dark: #211b45;
+  --form-purple-deep: #30265f;
+  --form-purple: #5141a5;
+  --form-purple-light: #7061ca;
+  --form-lavender: #eeeafd;
+  --form-background: #f6f4fc;
+  --form-white: #ffffff;
+  --form-text: #29263d;
+  --form-muted: #77738b;
+  --form-border: #e8e5f1;
+}
+
+/* PAGE */
+
+.admin-scheme-form-page {
+  min-height: 100vh;
+  padding: 35px 25px;
+  background: var(--form-background);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--form-text);
+}
+
+/* BACK BUTTON */
+
+.scheme-form-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 19px;
+  background: var(--form-white);
+  color: var(--form-purple);
+  border: 1px solid var(--form-border);
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.scheme-form-back:hover {
+  background: var(--form-purple);
+  color: white;
+  border-color: var(--form-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 13px rgba(81, 65, 165, 0.18);
+}
+
+/* FORM CONTAINER */
+
+.admin-scheme-form-container {
+  max-width: 780px;
+  margin: 30px auto;
+  padding: 38px 42px;
+  background: var(--form-white);
+  border: 1px solid var(--form-border);
+  border-radius: 17px;
+  box-shadow: 0 7px 25px rgba(43, 32, 91, 0.07);
+}
+
+/* FORM HEADING */
+
+.admin-scheme-form-container h1 {
+  margin: 0 0 10px;
+  color: var(--form-purple-dark);
+  font-size: 29px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.admin-scheme-form-container p {
+  margin: 0 0 30px;
+  color: var(--form-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* FORM LAYOUT */
+
+.admin-scheme-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* LABELS */
+
+.admin-scheme-form-container label {
+  margin-top: 7px;
+  color: var(--form-purple-deep);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* INPUTS, SELECTS AND TEXTAREAS */
+
+.admin-scheme-form-container input,
+.admin-scheme-form-container select,
+.admin-scheme-form-container textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  background: #fcfbff;
+  color: var(--form-text);
+  border: 1px solid var(--form-border);
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.admin-scheme-form-container input,
+.admin-scheme-form-container select {
+  min-height: 46px;
+}
+
+.admin-scheme-form-container textarea {
+  min-height: 110px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+/* PLACEHOLDERS */
+
+.admin-scheme-form-container input::placeholder,
+.admin-scheme-form-container textarea::placeholder {
+  color: #aaa6bb;
+}
+
+/* FOCUS EFFECT */
+
+.admin-scheme-form-container input:focus,
+.admin-scheme-form-container select:focus,
+.admin-scheme-form-container textarea:focus {
+  background: white;
+  border-color: var(--form-purple-light);
+  box-shadow: 0 0 0 3px rgba(112, 97, 202, 0.12);
+}
+
+/* SUBMIT BUTTON */
+
+.admin-scheme-form-container form button {
+  margin-top: 20px;
+  padding: 14px 20px;
+  background: linear-gradient(
+    135deg,
+    var(--form-purple),
+    var(--form-purple-light)
+  );
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 5px 14px rgba(81, 65, 165, 0.2);
+}
+
+.admin-scheme-form-container form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(81, 65, 165, 0.27);
+}
+
+.admin-scheme-form-container form button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+  .admin-scheme-form-page {
+    padding: 22px 14px;
+  }
+
+  .admin-scheme-form-container {
+    margin: 22px auto;
+    padding: 26px 20px;
+    border-radius: 13px;
+  }
+
+  .admin-scheme-form-container h1 {
+    font-size: 24px;
+  }
+
+  .admin-scheme-form-container p {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,223 @@
+/* ==========================================
+   SAHAYAK AI — GLOBAL DESIGN SYSTEM
+   Premium Purple & Lavender Theme
+========================================== */
+
+:root {
+  --primary: #5141a5;
+  --primary-dark: #30265f;
+  --primary-deep: #211b45;
+  --primary-light: #7061ca;
+
+  --lavender: #eeeafd;
+  --background: #f6f4fc;
+  --white: #ffffff;
+
+  --text: #29263d;
+  --muted: #77738b;
+  --border: #e8e5f1;
+
+  --success: #21865b;
+  --danger: #d64545;
+  --warning: #c58a28;
+
+  --shadow-sm: 0 3px 12px rgba(48, 38, 95, 0.06);
+  --shadow-md: 0 8px 25px rgba(48, 38, 95, 0.09);
+  --shadow-lg: 0 15px 40px rgba(48, 38, 95, 0.12);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==========================================
+   TYPOGRAPHY
+========================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 750;
+}
+
+h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 1.3rem;
+  font-weight: 650;
+}
+
+p {
+  line-height: 1.7;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--primary-light);
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(112, 97, 202, 0.25);
+  outline-offset: 2px;
+}
+
+/* ==========================================
+   FORM ELEMENTS
+========================================== */
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #aaa5b9;
+}
+
+input,
+select,
+textarea {
+  color: var(--text);
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0eef7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7bee7;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-light);
+}
+
+/* ==========================================
+   SELECTION
+========================================== */
+
+::selection {
+  background: #dcd5f7;
+  color: var(--primary-deep);
+}
+
+/* ==========================================
+   RESPONSIVE TYPOGRAPHY
+========================================== */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.45rem;
+  }
+
+  h3 {
+    font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.55rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+}

@@ -1,0 +1,513 @@
+/* =========================================
+   SAHAYAK AI — PREMIUM PURPLE THEME
+   DOCUMENT CHECKLIST PAGE
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.document-checklist-page {
+  min-height: 100vh;
+  background: #f6f4fc;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #29263d;
+}
+
+/* NAVBAR */
+
+.checklist-navbar {
+  background: #ffffff;
+  padding: 19px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 15px rgba(48, 38, 95, 0.07);
+  border-bottom: 1px solid #eeeaf7;
+}
+
+.checklist-navbar h2 {
+  color: #30265f;
+  margin: 0;
+  font-size: 23px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.checklist-back-button {
+  text-decoration: none;
+  background: linear-gradient(135deg, #5141a5, #7061ca);
+  color: white;
+  padding: 11px 20px;
+  border-radius: 9px;
+  font-weight: 650;
+  font-size: 14px;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 12px rgba(81, 65, 165, 0.17);
+}
+
+.checklist-back-button:hover {
+  background: #30265f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(81, 65, 165, 0.23);
+}
+
+/* MAIN CONTAINER */
+
+.checklist-container {
+  max-width: 950px;
+  margin: 45px auto;
+  padding: 20px;
+}
+
+/* PAGE HEADING */
+
+.checklist-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.checklist-heading h1 {
+  color: #30265f;
+  font-size: 34px;
+  font-weight: 750;
+  letter-spacing: -0.8px;
+  margin-bottom: 12px;
+}
+
+.checklist-heading p {
+  color: #77738b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* SCHEME SELECTION */
+
+.scheme-selection {
+  background: #ffffff;
+  padding: 27px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  border: 1px solid #eae6f5;
+  box-shadow: 0 5px 20px rgba(48, 38, 95, 0.045);
+}
+
+.scheme-selection label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 13px;
+  color: #30265f;
+  font-size: 15px;
+}
+
+.scheme-selection select {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid #ded9ed;
+  border-radius: 9px;
+  font-size: 14px;
+  outline: none;
+  color: #38334f;
+  background: #fcfbff;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.scheme-selection select:focus {
+  border-color: #7061ca;
+  box-shadow: 0 0 0 3px rgba(112, 97, 202, 0.12);
+}
+
+/* DOCUMENT SUMMARY */
+
+.document-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+  margin-top: 22px;
+  margin-bottom: 25px;
+}
+
+.summary-box {
+  padding: 22px 16px;
+  border-radius: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  border: 1px solid transparent;
+  transition: 0.25s ease;
+}
+
+.summary-box:hover {
+  transform: translateY(-3px);
+}
+
+.summary-box span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.summary-box strong {
+  font-size: 29px;
+  font-weight: 750;
+}
+
+.collected-box {
+  background: #eeeafd;
+  color: #5141a5;
+  border-color: #ded7fa;
+}
+
+.pending-box {
+  background: #fff5e8;
+  color: #a66a18;
+  border-color: #f5e2c5;
+}
+
+.total-box {
+  background: #eaf0ff;
+  color: #405aab;
+  border-color: #d9e3ff;
+}
+
+/* DOCUMENT CARD */
+
+.document-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  border: 1px solid #eae6f5;
+  box-shadow: 0 6px 24px rgba(48, 38, 95, 0.055);
+}
+
+.document-card h2 {
+  color: #30265f;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 23px;
+  font-weight: 750;
+}
+
+.document-ministry {
+  color: #77738b;
+  margin-bottom: 28px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.document-card h3 {
+  color: #38334f;
+  margin-bottom: 20px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* PROGRESS SECTION */
+
+.document-progress {
+  background: #f8f6ff;
+  padding: 21px;
+  border-radius: 12px;
+  margin-bottom: 27px;
+  border: 1px solid #eeeafd;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 13px;
+  color: #514b69;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.progress-track {
+  height: 11px;
+  background: #e5e1f1;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #5141a5, #8b7ce0);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.document-progress p {
+  text-align: right;
+  color: #5141a5;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.progress-percentage {
+  font-weight: 700;
+  text-align: right;
+  margin-top: 9px;
+  color: #5141a5;
+  font-size: 13px;
+}
+
+/* DOCUMENT LIST */
+
+.document-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.document-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px 18px;
+  background: #fbfaff;
+  border: 1px solid #eae6f5;
+  border-radius: 11px;
+  cursor: pointer;
+  color: #38334f;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+.document-item:hover {
+  background: #f1edff;
+  border-color: #b9adee;
+  transform: translateX(3px);
+}
+
+.document-item input {
+  width: 19px;
+  height: 19px;
+  accent-color: #5141a5;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.document-item small {
+  margin-left: auto;
+  color: #77738b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* COLLECTED DOCUMENT */
+
+.document-item.document-collected {
+  background: #f0edff;
+  border-color: #c9bff4;
+}
+
+.document-item.document-collected small {
+  color: #5141a5;
+  font-weight: 700;
+}
+
+/* SUCCESS MESSAGES */
+
+.document-success,
+.checklist-success {
+  margin-top: 22px;
+  padding: 16px;
+  background: #eeeafd;
+  color: #5141a5;
+  border: 1px solid #dcd5f5;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 650;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* PENDING MESSAGE */
+
+.checklist-pending {
+  background: #fff5e8;
+  color: #94621c;
+  border: 1px solid #f3dfc0;
+  padding: 16px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* OFFICIAL WEBSITE BUTTON */
+
+.official-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 27px;
+  background: linear-gradient(135deg, #5141a5, #7061ca);
+  color: white;
+  text-decoration: none;
+  padding: 13px 23px;
+  border-radius: 9px;
+  font-weight: 650;
+  font-size: 14px;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 12px rgba(81, 65, 165, 0.17);
+}
+
+.official-link:hover {
+  background: #30265f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(81, 65, 165, 0.23);
+}
+
+/* RESET BUTTON */
+
+.reset-checklist-button {
+  margin-top: 19px;
+  padding: 12px 21px;
+  border: 1px solid #f0cbd3;
+  border-radius: 9px;
+  background: #fff0f2;
+  color: #bd3853;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.reset-checklist-button:hover {
+  background: #bd3853;
+  color: white;
+  border-color: #bd3853;
+  transform: translateY(-2px);
+}
+
+/* EMPTY STATE */
+
+.checklist-empty {
+  margin-top: 25px;
+  padding: 45px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px dashed #c9c1e5;
+  border-radius: 15px;
+  box-shadow: 0 4px 16px rgba(48, 38, 95, 0.04);
+}
+
+.checklist-empty h3 {
+  margin-bottom: 10px;
+  color: #30265f;
+  font-size: 19px;
+}
+
+.checklist-empty p {
+  color: #77738b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* LOADING AND ERROR */
+
+.checklist-message {
+  text-align: center;
+  color: #77738b;
+  padding: 25px;
+  font-size: 14px;
+}
+
+.checklist-error {
+  text-align: center;
+  color: #c43c54;
+  padding: 25px;
+  font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .checklist-container {
+    margin: 25px auto;
+    padding: 16px;
+  }
+
+  .document-card {
+    padding: 24px;
+  }
+
+  .checklist-heading h1 {
+    font-size: 29px;
+  }
+}
+
+@media (max-width: 600px) {
+  .checklist-navbar {
+    padding: 15px 18px;
+    gap: 12px;
+  }
+
+  .checklist-navbar h2 {
+    font-size: 19px;
+  }
+
+  .checklist-back-button {
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+
+  .checklist-container {
+    margin: 18px auto;
+    padding: 13px;
+  }
+
+  .checklist-heading {
+    margin-bottom: 25px;
+  }
+
+  .checklist-heading h1 {
+    font-size: 25px;
+  }
+
+  .checklist-heading p {
+    font-size: 14px;
+  }
+
+  .scheme-selection {
+    padding: 20px;
+  }
+
+  .document-card {
+    padding: 19px;
+  }
+
+  .document-card h2 {
+    font-size: 20px;
+  }
+
+  .document-summary {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .summary-box {
+    padding: 17px;
+  }
+
+  .summary-box strong {
+    font-size: 25px;
+  }
+
+  .document-item {
+    flex-wrap: wrap;
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .document-item small {
+    margin-left: 29px;
+  }
+
+  .official-link {
+    width: 100%;
+  }
+}

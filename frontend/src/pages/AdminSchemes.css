@@ -1,0 +1,437 @@
+/* =========================================
+   SAHAYAK AI — PREMIUM PURPLE THEME
+   Admin Government Schemes Management
+========================================= */
+
+:root {
+  --scheme-purple-dark: #211b45;
+  --scheme-purple-deep: #30265f;
+  --scheme-purple: #5141a5;
+  --scheme-purple-light: #7061ca;
+  --scheme-lavender: #eeeafd;
+  --scheme-background: #f6f4fc;
+  --scheme-white: #ffffff;
+  --scheme-text: #29263d;
+  --scheme-muted: #77738b;
+  --scheme-border: #e8e5f1;
+}
+
+/* MAIN PAGE */
+
+.admin-schemes-page {
+  min-height: 100vh;
+  padding: 38px 45px;
+  background: var(--scheme-background);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--scheme-text);
+}
+
+/* HEADER */
+
+.admin-schemes-header {
+  margin-bottom: 25px;
+}
+
+.admin-schemes-header h1 {
+  margin: 25px 0 8px;
+  color: var(--scheme-purple-dark);
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.admin-schemes-header p {
+  margin: 0;
+  color: var(--scheme-muted);
+  font-size: 15px;
+}
+
+/* BACK BUTTON */
+
+.schemes-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 19px;
+  background: var(--scheme-white);
+  color: var(--scheme-purple);
+  border: 1px solid var(--scheme-border);
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.schemes-back-btn:hover {
+  background: var(--scheme-purple);
+  color: white;
+  border-color: var(--scheme-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 13px rgba(81, 65, 165, 0.18);
+}
+
+/* ADD SCHEME BUTTON */
+
+.scheme-form-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 27px auto;
+  padding: 13px 23px;
+  background: linear-gradient(
+    135deg,
+    var(--scheme-purple),
+    var(--scheme-purple-light)
+  );
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 5px 14px rgba(81, 65, 165, 0.2);
+}
+
+.scheme-form-back:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 19px rgba(81, 65, 165, 0.28);
+}
+
+/* STATISTICS */
+
+.admin-schemes-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.admin-scheme-stat-card {
+  position: relative;
+  overflow: hidden;
+  padding: 25px 27px;
+  background: var(--scheme-white);
+  border: 1px solid var(--scheme-border);
+  border-radius: 15px;
+  box-shadow: 0 4px 16px rgba(43, 32, 91, 0.045);
+  transition: 0.25s ease;
+}
+
+.admin-scheme-stat-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    var(--scheme-purple),
+    var(--scheme-purple-light)
+  );
+}
+
+.admin-scheme-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 23px rgba(43, 32, 91, 0.09);
+}
+
+.admin-scheme-stat-card h3 {
+  margin: 0 0 13px;
+  color: var(--scheme-muted);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.admin-scheme-stat-card h2 {
+  margin: 0;
+  color: var(--scheme-purple-dark);
+  font-size: 34px;
+  font-weight: 750;
+}
+
+/* SEARCH AND FILTER */
+
+.admin-schemes-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+  padding: 19px;
+  background: var(--scheme-white);
+  border: 1px solid var(--scheme-border);
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(43, 32, 91, 0.035);
+}
+
+.admin-schemes-controls input,
+.admin-schemes-controls select {
+  min-height: 46px;
+  padding: 0 15px;
+  background: #fcfbff;
+  color: var(--scheme-text);
+  border: 1px solid var(--scheme-border);
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.admin-schemes-controls input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.admin-schemes-controls select {
+  min-width: 210px;
+  cursor: pointer;
+}
+
+.admin-schemes-controls input:focus,
+.admin-schemes-controls select:focus {
+  background: white;
+  border-color: var(--scheme-purple-light);
+  box-shadow: 0 0 0 3px rgba(112, 97, 202, 0.12);
+}
+
+.admin-schemes-controls input::placeholder {
+  color: #aaa6bb;
+}
+
+/* ERROR MESSAGE */
+
+.admin-schemes-error {
+  margin-bottom: 20px;
+  padding: 14px 17px;
+  background: #fff0f0;
+  color: #b42335;
+  border: 1px solid #f5d0d4;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+/* TABLE CONTAINER */
+
+.admin-schemes-table-container {
+  overflow-x: auto;
+  padding: 0;
+  background: var(--scheme-white);
+  border: 1px solid var(--scheme-border);
+  border-radius: 14px;
+  box-shadow: 0 4px 17px rgba(43, 32, 91, 0.05);
+}
+
+/* TABLE */
+
+.admin-schemes-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-schemes-table thead {
+  background: var(--scheme-lavender);
+}
+
+.admin-schemes-table th {
+  padding: 17px 19px;
+  color: var(--scheme-purple-dark);
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--scheme-border);
+}
+
+.admin-schemes-table td {
+  padding: 17px 19px;
+  color: #514e63;
+  font-size: 13px;
+  line-height: 1.5;
+  border-bottom: 1px solid #f0eef6;
+  vertical-align: middle;
+}
+
+.admin-schemes-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.admin-schemes-table tbody tr:hover {
+  background: #faf9ff;
+}
+
+.admin-schemes-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-schemes-table td:first-child {
+  color: var(--scheme-purple);
+  font-weight: 700;
+}
+
+.admin-schemes-table td:nth-child(2) {
+  min-width: 190px;
+  color: var(--scheme-purple-dark);
+  font-weight: 650;
+}
+
+.admin-schemes-table td:nth-child(4) {
+  min-width: 180px;
+}
+
+/* STATUS BADGES */
+
+.scheme-active,
+.scheme-inactive {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 75px;
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.2px;
+}
+
+.scheme-active {
+  background: #e8f7ef;
+  color: #18804a;
+  border: 1px solid #c9ecd9;
+}
+
+.scheme-inactive {
+  background: #fff0f0;
+  color: #c13d4a;
+  border: 1px solid #f5d2d5;
+}
+
+/* ACTIVATE / DEACTIVATE BUTTONS */
+
+.scheme-activate-btn,
+.scheme-deactivate-btn {
+  min-width: 105px;
+  padding: 9px 14px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.22s ease;
+}
+
+.scheme-activate-btn {
+  background: var(--scheme-purple);
+  box-shadow: 0 3px 8px rgba(81, 65, 165, 0.15);
+}
+
+.scheme-activate-btn:hover {
+  background: var(--scheme-purple-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(81, 65, 165, 0.22);
+}
+
+.scheme-deactivate-btn {
+  background: #e05260;
+  box-shadow: 0 3px 8px rgba(224, 82, 96, 0.13);
+}
+
+.scheme-deactivate-btn:hover {
+  background: #c63d4b;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(224, 82, 96, 0.2);
+}
+
+.scheme-activate-btn:disabled,
+.scheme-deactivate-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* LOADING AND EMPTY MESSAGES */
+
+.admin-schemes-message {
+  padding: 55px 20px;
+  color: var(--scheme-muted);
+  text-align: center;
+  font-size: 15px;
+}
+
+/* RECORD COUNT */
+
+.admin-schemes-count {
+  margin-top: 17px;
+  color: var(--scheme-muted);
+  text-align: right;
+  font-size: 13px;
+  font-weight: 550;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .admin-schemes-page {
+    padding: 28px 24px;
+  }
+
+  .admin-schemes-stats {
+    gap: 15px;
+  }
+
+  .admin-scheme-stat-card {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 650px) {
+  .admin-schemes-page {
+    padding: 22px 15px;
+  }
+
+  .admin-schemes-header h1 {
+    font-size: 24px;
+  }
+
+  .admin-schemes-stats {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .admin-scheme-stat-card {
+    padding: 19px 22px;
+  }
+
+  .admin-scheme-stat-card h2 {
+    font-size: 29px;
+  }
+
+  .admin-schemes-controls {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 15px;
+  }
+
+  .admin-schemes-controls input,
+  .admin-schemes-controls select {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .scheme-form-back {
+    width: 100%;
+    margin-bottom: 22px;
+  }
+
+  .admin-schemes-count {
+    text-align: center;
+  }
+}

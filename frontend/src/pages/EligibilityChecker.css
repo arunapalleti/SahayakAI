@@ -1,0 +1,823 @@
+/* =========================================
+   SAHAYAK AI — PREMIUM PURPLE THEME
+   ELIGIBILITY CHECKER
+========================================= */
+
+:root {
+  --eligibility-dark: #211b45;
+  --eligibility-deep: #30265f;
+  --eligibility-primary: #5141a5;
+  --eligibility-accent: #7061ca;
+  --eligibility-light: #eeeafd;
+  --eligibility-bg: #f6f4fc;
+  --eligibility-white: #ffffff;
+  --eligibility-text: #29263d;
+  --eligibility-muted: #77738b;
+  --eligibility-border: #e8e5f1;
+  --eligibility-shadow: 0 12px 35px rgba(48, 38, 95, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.eligibility-page {
+  min-height: 100vh;
+  padding-bottom: 65px;
+  background: var(--eligibility-bg);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--eligibility-text);
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.eligibility-header {
+  position: relative;
+  padding: 48px 25px 55px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(
+    125deg,
+    var(--eligibility-dark),
+    var(--eligibility-primary),
+    var(--eligibility-accent)
+  );
+  overflow: hidden;
+}
+
+.eligibility-header::before,
+.eligibility-header::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  pointer-events: none;
+}
+
+.eligibility-header::before {
+  width: 280px;
+  height: 280px;
+  top: -160px;
+  right: 8%;
+}
+
+.eligibility-header::after {
+  width: 220px;
+  height: 220px;
+  bottom: -150px;
+  left: 8%;
+}
+
+.eligibility-header h1 {
+  position: relative;
+  z-index: 1;
+  margin: 30px 0 12px;
+  font-size: 34px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+  color: white;
+}
+
+.eligibility-header p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #e8e3ff;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.back-link {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  padding: 10px 19px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 9px;
+  color: white;
+  background: rgba(255, 255, 255, 0.12);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.back-link:hover {
+  background: white;
+  color: var(--eligibility-primary);
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   ELIGIBILITY FORM
+========================================= */
+
+.eligibility-form {
+  width: min(1050px, calc(100% - 40px));
+  margin: -22px auto 35px;
+  position: relative;
+  z-index: 2;
+  padding: 35px;
+  background: white;
+  border: 1px solid var(--eligibility-border);
+  border-radius: 18px;
+  box-shadow: var(--eligibility-shadow);
+}
+
+/* =========================================
+   FORM SECTIONS
+========================================= */
+
+.eligibility-section {
+  margin-bottom: 28px;
+  padding: 27px;
+  background: #fcfbff;
+  border: 1px solid var(--eligibility-border);
+  border-radius: 14px;
+}
+
+.eligibility-section h2 {
+  margin: 0 0 24px;
+  padding-bottom: 15px;
+  color: var(--eligibility-dark);
+  font-size: 20px;
+  font-weight: 750;
+  border-bottom: 2px solid var(--eligibility-light);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 25px;
+}
+
+/* =========================================
+   FORM FIELDS
+========================================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.form-group label {
+  margin-bottom: 9px;
+  color: #40395e;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.required {
+  margin-left: 4px;
+  color: #dc4563;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 14px;
+  border: 1px solid #ded9ed;
+  border-radius: 9px;
+  outline: none;
+  background: white;
+  color: var(--eligibility-text);
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: #aaa5b8;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--eligibility-accent);
+  box-shadow: 0 0 0 3px rgba(112, 97, 202, 0.13);
+}
+
+.form-group select {
+  cursor: pointer;
+}
+
+/* =========================================
+   FORM BUTTONS
+========================================= */
+
+.eligibility-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.check-eligibility-btn,
+.reset-form-btn {
+  min-height: 49px;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.check-eligibility-btn {
+  min-width: 230px;
+  color: white;
+  background: linear-gradient(
+    120deg,
+    var(--eligibility-primary),
+    var(--eligibility-accent)
+  );
+  box-shadow: 0 7px 18px rgba(81, 65, 165, 0.2);
+}
+
+.check-eligibility-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 11px 23px rgba(81, 65, 165, 0.28);
+}
+
+.check-eligibility-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.reset-form-btn {
+  min-width: 135px;
+  color: var(--eligibility-primary);
+  background: var(--eligibility-light);
+  border: 1px solid #dcd5f4;
+}
+
+.reset-form-btn:hover {
+  color: white;
+  background: var(--eligibility-primary);
+}
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.eligibility-error {
+  width: min(1050px, calc(100% - 40px));
+  margin: 20px auto;
+  padding: 16px 20px;
+  color: #a52b43;
+  background: #fff0f2;
+  border: 1px solid #f4cbd3;
+  border-left: 5px solid #d94b65;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+/* =========================================
+   RESULTS SECTION
+========================================= */
+
+.eligibility-results {
+  width: min(1050px, calc(100% - 40px));
+  margin: 40px auto;
+}
+
+.eligibility-results > h2 {
+  margin-bottom: 25px;
+  color: var(--eligibility-dark);
+  font-size: 27px;
+  font-weight: 750;
+  text-align: center;
+}
+
+/* =========================================
+   RESULTS SUMMARY
+========================================= */
+
+.eligibility-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.summary-card {
+  padding: 25px 18px;
+  text-align: center;
+  background: white;
+  border: 1px solid var(--eligibility-border);
+  border-radius: 13px;
+  box-shadow: var(--eligibility-shadow);
+  transition: 0.25s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+  border-color: #c9c0ef;
+}
+
+.summary-card h3 {
+  margin: 0 0 8px;
+  color: var(--eligibility-primary);
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.summary-card p {
+  margin: 0;
+  color: var(--eligibility-muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* =========================================
+   RECOMMENDATION GROUPS
+========================================= */
+
+.recommendation-group,
+.not-eligible-section {
+  margin-top: 38px;
+}
+
+.recommendation-group > h2,
+.not-eligible-section > h2 {
+  margin-bottom: 10px;
+  color: var(--eligibility-dark);
+  font-size: 22px;
+  font-weight: 750;
+}
+
+.recommendation-group > p,
+.not-eligible-section > p {
+  margin-bottom: 22px;
+  color: var(--eligibility-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   RESULT CARDS
+========================================= */
+
+.eligibility-result-card {
+  margin: 22px 0;
+  padding: 26px;
+  background: white;
+  border: 1px solid var(--eligibility-border);
+  border-radius: 15px;
+  box-shadow: var(--eligibility-shadow);
+  transition: 0.25s ease;
+}
+
+.eligibility-result-card:hover {
+  border-color: #c9c0ef;
+  box-shadow: 0 14px 35px rgba(48, 38, 95, 0.12);
+}
+
+.result-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--eligibility-border);
+}
+
+.result-card-header h3 {
+  margin: 0;
+  color: var(--eligibility-dark);
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.result-number {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  height: 38px;
+  padding: 0 10px;
+  color: white;
+  background: var(--eligibility-primary);
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+/* =========================================
+   MATCH SCORE
+========================================= */
+
+.enhanced-score-card {
+  margin-bottom: 22px;
+  padding: 21px;
+  background: #f7f5ff;
+  border: 1px solid #e5e0fa;
+  border-radius: 12px;
+}
+
+.enhanced-score-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.score-label {
+  display: block;
+  color: var(--eligibility-dark);
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.score-description {
+  margin: 6px 0 0;
+  color: var(--eligibility-muted);
+  font-size: 12px;
+}
+
+.score-percentage {
+  color: var(--eligibility-primary);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.enhanced-progress-track {
+  width: 100%;
+  height: 10px;
+  overflow: hidden;
+  background: #e2def2;
+  border-radius: 20px;
+}
+
+.enhanced-progress-fill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--eligibility-primary),
+    #9a88e8
+  );
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+.score-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: 15px;
+}
+
+.score-details span {
+  color: #625b7b;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* =========================================
+   RECOMMENDATION STATUS
+========================================= */
+
+.enhanced-status-section {
+  margin-bottom: 22px;
+  padding: 19px;
+  background: #fcfbff;
+  border: 1px solid var(--eligibility-border);
+  border-radius: 11px;
+}
+
+.status-label {
+  display: block;
+  margin-bottom: 11px;
+  color: var(--eligibility-muted);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.enhanced-status-badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.potential-match {
+  color: #18764c;
+  background: #e5f7ed;
+}
+
+.needs-verification {
+  color: #96600b;
+  background: #fff4d9;
+}
+
+.needs-information {
+  color: #345b9b;
+  background: #e9f1ff;
+}
+
+.not-eligible {
+  color: #a83245;
+  background: #ffebee;
+}
+
+.status-description {
+  margin: 12px 0 0;
+  color: var(--eligibility-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   VERIFICATION INFORMATION
+========================================= */
+
+.verisication-info-card,
+.verification-info-card {
+  margin-bottom: 22px;
+  padding: 20px;
+  background: #f8f7fc;
+  border: 1px solid var(--eligibility-border);
+  border-radius: 11px;
+}
+
+.verisication-info-card h4,
+.verification-info-card h4 {
+  margin: 0 0 17px;
+  color: var(--eligibility-dark);
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.verification-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--eligibility-border);
+  font-size: 13px;
+}
+
+.verification-detail strong {
+  color: #494263;
+}
+
+.verification-detail span {
+  color: var(--eligibility-muted);
+  text-align: right;
+}
+
+.verification-source-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--eligibility-primary);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.verification-source-link:hover {
+  text-decoration: underline;
+}
+
+.verification-note {
+  margin: 14px 0 0;
+  padding: 12px;
+  color: #78622b;
+  background: #fff8e7;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   SCHEME INFORMATION
+========================================= */
+
+.scheme-information {
+  margin: 20px 0;
+  padding: 19px;
+  background: #fcfbff;
+  border: 1px solid var(--eligibility-border);
+  border-radius: 10px;
+}
+
+.scheme-information p {
+  margin: 9px 0;
+  color: #666078;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.scheme-information strong {
+  color: var(--eligibility-dark);
+}
+
+/* =========================================
+   RESULT LISTS
+========================================= */
+
+.result-list {
+  margin: 20px 0;
+  padding: 19px;
+  background: white;
+  border: 1px solid var(--eligibility-border);
+  border-radius: 10px;
+}
+
+.result-list h4 {
+  margin: 0 0 13px;
+  color: var(--eligibility-dark);
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.result-list ul {
+  margin: 0;
+  padding-left: 21px;
+}
+
+.result-list li {
+  padding: 5px 0;
+  color: #69647b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   OFFICIAL WEBSITE BUTTON
+========================================= */
+
+.official-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  padding: 12px 19px;
+  color: white;
+  background: linear-gradient(
+    120deg,
+    var(--eligibility-primary),
+    var(--eligibility-accent)
+  );
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.official-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 17px rgba(81, 65, 165, 0.22);
+}
+
+/* =========================================
+   REJECTED SCHEME CARDS
+========================================= */
+
+.rejected-result-card {
+  border-left: 5px solid #d76a7b;
+}
+
+.rejected-result-card .result-number {
+  background: #b84b60;
+}
+
+/* =========================================
+   EMPTY RESULTS
+========================================= */
+
+.no-results-message {
+  padding: 28px;
+  margin: 18px 0;
+  text-align: center;
+  background: white;
+  border: 1px dashed #d5cfee;
+  border-radius: 11px;
+}
+
+.no-results-message p {
+  margin: 0;
+  color: var(--eligibility-muted);
+  font-size: 14px;
+}
+
+/* =========================================
+   DISCLAIMER
+========================================= */
+
+.eligibility-disclaimer {
+  margin-top: 35px;
+  padding: 22px;
+  background: #f0edff;
+  border: 1px solid #dcd5fa;
+  border-left: 5px solid var(--eligibility-primary);
+  border-radius: 10px;
+}
+
+.eligibility-disclaimer strong {
+  color: var(--eligibility-dark);
+  font-size: 15px;
+}
+
+.eligibility-disclaimer p {
+  margin: 9px 0 0;
+  color: #625b7a;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .eligibility-header {
+    padding: 35px 20px 45px;
+  }
+
+  .eligibility-header h1 {
+    font-size: 27px;
+  }
+
+  .eligibility-form {
+    width: calc(100% - 24px);
+    padding: 20px 15px;
+  }
+
+  .eligibility-section {
+    padding: 20px 15px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .eligibility-summary {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .eligibility-results {
+    width: calc(100% - 24px);
+  }
+
+  .eligibility-result-card {
+    padding: 19px;
+  }
+
+  .result-card-header h3 {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 480px) {
+  .eligibility-header h1 {
+    font-size: 23px;
+  }
+
+  .eligibility-header p {
+    font-size: 13px;
+  }
+
+  .eligibility-buttons {
+    flex-direction: column;
+  }
+
+  .check-eligibility-btn,
+  .reset-form-btn {
+    width: 100%;
+  }
+
+  .enhanced-score-top {
+    align-items: flex-start;
+  }
+
+  .score-percentage {
+    font-size: 25px;
+  }
+
+  .verification-detail {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .verification-detail span {
+    text-align: left;
+  }
+}

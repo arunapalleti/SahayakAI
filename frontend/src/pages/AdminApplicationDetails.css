@@ -1,0 +1,160 @@
+.admin-details-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f5f7f5;
+  font-family: Arial, sans-serif;
+}
+
+.admin-details-back {
+  background: #244d3a;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 22px;
+}
+
+.admin-details-page h1 {
+  color: #244d3a;
+  margin-bottom: 8px;
+}
+
+.admin-details-subtitle {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.admin-details-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 22px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.admin-details-card h2 {
+  color: #244d3a;
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+
+.admin-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.admin-details-grid label,
+.admin-details-description label {
+  font-size: 13px;
+  color: #777;
+  font-weight: bold;
+}
+
+.admin-details-grid p,
+.admin-details-description p {
+  color: #333;
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+}
+
+.admin-details-description {
+  margin-top: 22px;
+}
+
+.admin-status {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #e8f0eb;
+  color: #244d3a !important;
+  font-weight: bold;
+}
+
+.admin-status.approved {
+  background: #d4edda;
+  color: #155724 !important;
+}
+
+.admin-status.rejected {
+  background: #f8d7da;
+  color: #721c24 !important;
+}
+
+.admin-status.under-review {
+  background: #fff3cd;
+  color: #856404 !important;
+}
+
+.admin-status.submitted {
+  background: #d1ecf1;
+  color: #0c5460 !important;
+}
+
+/* Timeline */
+
+.admin-timeline {
+  border-left: 3px solid #d8e5dc;
+  margin-left: 10px;
+  padding-left: 25px;
+}
+
+.admin-timeline-item {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.admin-timeline-dot {
+  position: absolute;
+  left: -34px;
+  top: 4px;
+  width: 15px;
+  height: 15px;
+  background: #397653;
+  border-radius: 50%;
+  border: 3px solid #e1eee5;
+}
+
+.admin-timeline-content h3 {
+  color: #244d3a;
+  margin-bottom: 8px;
+}
+
+.admin-timeline-content p {
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.admin-timeline-content small {
+  color: #888;
+}
+
+.admin-details-empty {
+  color: #777;
+}
+
+.admin-details-loading {
+  padding: 50px;
+  text-align: center;
+  color: #244d3a;
+}
+
+.admin-details-error {
+  color: #c0392b;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .admin-details-page {
+    padding: 18px;
+  }
+
+  .admin-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-details-card {
+    padding: 18px;
+  }
+}

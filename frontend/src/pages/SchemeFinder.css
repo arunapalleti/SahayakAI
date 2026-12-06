@@ -1,0 +1,347 @@
+/* =========================================
+   SAHAYAK AI — PREMIUM PURPLE THEME
+   Scheme Finder Page
+========================================= */
+
+.scheme-page {
+  min-height: 100vh;
+  padding: 45px 6%;
+  background: #f6f4fc;
+  color: #29263d;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.scheme-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.scheme-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #30265f;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.scheme-header p {
+  color: #77738b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #5141a5;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.back-link:hover {
+  color: #30265f;
+  transform: translateX(-4px);
+}
+
+/* SEARCH SECTION */
+
+.scheme-search-section {
+  max-width: 780px;
+  margin: 0 auto 50px;
+  display: flex;
+  gap: 12px;
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(48, 38, 95, 0.08);
+  border: 1px solid #e8e5f1;
+}
+
+.scheme-search-section input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px 18px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: #faf9fe;
+  color: #29263d;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.scheme-search-section input:focus {
+  border-color: #8d80d4;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(112, 97, 202, 0.10);
+}
+
+.scheme-search-section input::placeholder {
+  color: #aaa6bb;
+}
+
+.scheme-search-section button {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #5141a5, #7061ca);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.scheme-search-section button:hover {
+  background: linear-gradient(135deg, #30265f, #5141a5);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(81, 65, 165, 0.22);
+}
+
+/* CATEGORY SECTION */
+
+.scheme-category-section {
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.scheme-category-section h2,
+.scheme-results h2 {
+  color: #30265f;
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.scheme-category-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.scheme-category-buttons button {
+  padding: 11px 23px;
+  border: 1px solid #e0dcf0;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #5141a5;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.scheme-category-buttons button:hover {
+  background: #eeeafd;
+  border-color: #a99fe0;
+  transform: translateY(-2px);
+}
+
+.scheme-category-buttons button.selected {
+  background: linear-gradient(135deg, #5141a5, #7061ca);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 5px 14px rgba(81, 65, 165, 0.20);
+}
+
+/* SCHEME RESULTS */
+
+.scheme-results {
+  margin-top: 20px;
+}
+
+.scheme-results > h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.scheme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* SCHEME CARD */
+
+.scheme-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid #e8e5f1;
+  box-shadow: 0 5px 20px rgba(48, 38, 95, 0.05);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.scheme-card:hover {
+  transform: translateY(-6px);
+  border-color: #c9c1ec;
+  box-shadow: 0 14px 30px rgba(48, 38, 95, 0.11);
+}
+
+/* CATEGORY BADGE */
+
+.scheme-category-tag {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 7px 14px;
+  background: #eeeafd;
+  color: #5141a5;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* SCHEME TITLE */
+
+.scheme-card h3 {
+  color: #30265f;
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 17px 0 10px;
+  font-weight: 700;
+}
+
+.scheme-ministry {
+  color: #817b98;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.scheme-card p,
+.scheme-details li {
+  color: #77738b;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* SCHEME DETAILS */
+
+.scheme-details {
+  margin-top: 20px;
+  border-top: 1px solid #eeeaf6;
+  padding-top: 17px;
+}
+
+.scheme-details h4 {
+  color: #5141a5;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 15px 0 9px;
+}
+
+.scheme-details ul {
+  padding-left: 20px;
+}
+
+.scheme-details li {
+  margin-bottom: 6px;
+}
+
+/* APPLY BUTTON */
+
+.scheme-apply-btn {
+  display: inline-block;
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 12px 21px;
+  background: linear-gradient(135deg, #5141a5, #7061ca);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.scheme-apply-btn:hover {
+  background: linear-gradient(135deg, #30265f, #5141a5);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(81, 65, 165, 0.20);
+}
+
+/* ERROR AND EMPTY STATES */
+
+.scheme-error {
+  color: #c0395b;
+  text-align: center;
+  background: #fff0f3;
+  border: 1px solid #f5cbd5;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.no-schemes {
+  text-align: center;
+  color: #817b98;
+  background: #ffffff;
+  padding: 35px 20px;
+  border-radius: 15px;
+  border: 1px dashed #d8d2eb;
+  font-size: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .scheme-page {
+    padding: 30px 5%;
+  }
+
+  .scheme-header h1 {
+    font-size: 29px;
+  }
+
+  .scheme-category-section h2,
+  .scheme-results h2 {
+    font-size: 21px;
+  }
+
+  .scheme-grid {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .scheme-page {
+    padding: 25px 16px;
+  }
+
+  .scheme-header h1 {
+    font-size: 26px;
+  }
+
+  .scheme-search-section {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .scheme-search-section button {
+    width: 100%;
+  }
+
+  .scheme-category-buttons {
+    gap: 9px;
+  }
+
+  .scheme-category-buttons button {
+    padding: 9px 16px;
+    font-size: 12px;
+  }
+
+  .scheme-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scheme-card {
+    padding: 22px;
+  }
+}
