@@ -209,24 +209,27 @@ function AIAssistant() {
     setLoading(true);
 
     try {
-    const response = await fetch(
+   
+const response = await fetch(
   `${API_BASE_URL}/api/ai/chat`,
   {
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({
-            message: messageText,
-            language: selectedLanguage,
-          }),
-        }
-      );
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      message: messageText,
+      language: selectedLanguage,
+    }),
+  }
+);
 
-      const data = await response.json();
+const data = await response.json();
 
-      if (!response.ok) {
-        throw new Error(data.message || "AI response failed.");
-      }
+if (!response.ok) {
+  throw new Error(data.message || "AI response failed.");
+}
+
 
       const reply =
         data.reply || "Sorry, I could not generate a response.";
