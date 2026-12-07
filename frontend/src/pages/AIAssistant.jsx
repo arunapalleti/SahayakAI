@@ -55,9 +55,9 @@ function AIAssistant() {
       setIsSpeaking(true);
 
       const response = await fetch(
-       `${API_BASE_URL}/api/tts/speak`
-        {
-          method: "POST",
+  `${API_BASE_URL}/api/tts/speak`,
+  {
+    method: "POST",
           headers: {
             "Content-Type": "application/json",
           },
@@ -209,10 +209,9 @@ function AIAssistant() {
     setLoading(true);
 
     try {
-      const response = await fetch(
-        `${API_BASE_URL}/api/ai/chat`,
-        {
-          method: "POST",
+    const response = await fetch(
+  `${API_BASE_URL}/api/ai/chat`,
+  {
           headers: {
             "Content-Type": "application/json",
           },
