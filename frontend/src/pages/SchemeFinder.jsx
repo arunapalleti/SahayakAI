@@ -11,12 +11,12 @@ function SchemeFinder() {
   const [error, setError] = useState("");
 
   // Fetch schemes from the backend
+   // Fetch schemes from the backend
   useEffect(() => {
     const fetchSchemes = async () => {
       try {
-        const response =`${API_BASE_URL}/api/schemes`
-         await fetch(
-          
+        const response = await fetch(
+          `${API_BASE_URL}/api/schemes`
         );
 
         const data = await response.json();

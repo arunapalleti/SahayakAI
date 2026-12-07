@@ -23,28 +23,27 @@ function UserDashboard() {
   // ======================================
   // FETCH UNREAD NOTIFICATION COUNT
   // ======================================
-
-  const fetchUnreadCount = async () => {
-    try {
-      const response = await fetch(
-       `${API_BASE_URL}/api`,
-        {
-          headers: {
-            Authorization: `Bearer ${token}`
-          }
+const fetchUnreadCount = async () => {
+  try {
+    const response = await fetch(
+      `${API_URL}/notifications/unread-count`,
+      {
+        headers: {
+          Authorization: `Bearer ${token}`
         }
-      );
+      }
+    );
 
-      if (!response.ok) return;
+    if (!response.ok) return;
 
-      const data = await response.json();
+    const data = await response.json();
 
-      setUnreadCount(data.unreadCount || 0);
+    setUnreadCount(data.unreadCount || 0);
 
-    } catch (error) {
-      console.error("Unread Count Error:", error);
-    }
-  };
+  } catch (error) {
+    console.error("Unread Count Error:", error);
+  }
+};
 
   // ======================================
   // FETCH ALL NOTIFICATIONS
