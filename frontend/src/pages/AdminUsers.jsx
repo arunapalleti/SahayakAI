@@ -21,7 +21,7 @@ function AdminUsers() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "`${API_BASE_URL}/api/admin/users`",
+       `${API_BASE_URL}/api/admin/users`,
         {
           headers: {
             Authorization: `Bearer ${token}`

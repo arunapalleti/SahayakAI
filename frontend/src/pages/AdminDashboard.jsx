@@ -21,7 +21,7 @@ function AdminDashboard() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "`${API_BASE_URL}/api/admin/dashboard`",
+          `${API_BASE_URL}/api/admin/dashboard`,
           {
             method: "GET",
             headers: {

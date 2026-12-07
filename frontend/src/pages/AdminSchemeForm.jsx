@@ -36,7 +36,7 @@ function AdminSchemeForm() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "`${API_BASE_URL}/api/schemes/admin/add`",
+      `${API_BASE_URL}/api/schemes/admin/add`,
         {
           method: "POST",
           headers: {
