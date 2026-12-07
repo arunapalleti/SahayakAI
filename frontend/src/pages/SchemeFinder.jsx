@@ -15,9 +15,9 @@ function SchemeFinder() {
   useEffect(() => {
     const fetchSchemes = async () => {
       try {
-        const response = await fetch(
-          `${API_BASE_URL}/api/schemes`
-        );
+        const response = await
+        fetch(`${API_BASE_URL}/api/schemes`)
+        
 
         const data = await response.json();
 
