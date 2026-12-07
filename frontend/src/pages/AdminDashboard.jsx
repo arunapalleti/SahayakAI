@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./AdminDashboard.css";
+import API_BASE_URL from "../config/api";
 
 function AdminDashboard() {
   const navigate = useNavigate();
@@ -20,7 +21,7 @@ function AdminDashboard() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/admin/dashboard",
+          "`${API_BASE_URL}/api/admin/dashboard`",
           {
             method: "GET",
             headers: {

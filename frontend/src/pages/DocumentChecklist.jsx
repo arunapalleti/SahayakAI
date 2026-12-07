@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "./DocumentChecklist.css";
+import API_BASE_URL from "../config/api";
 
 function DocumentChecklist() {
   const [schemes, setSchemes] = useState([]);
@@ -34,7 +35,7 @@ function DocumentChecklist() {
   useEffect(() => {
     const fetchSchemes = async () => {
       try {
-        const response = await fetch("http://localhost:5000/api/schemes");
+        const response = await fetch("`${API_BASE_URL}/api/schemes`");
         const data = await response.json();
 
         if (!response.ok) {

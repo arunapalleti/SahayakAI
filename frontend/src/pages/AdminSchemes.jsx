@@ -1,10 +1,10 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./AdminSchemes.css";
+import API_BASE_URL from "../config/api";
 
-const API_URL = "http://localhost:5000/api/schemes/admin/all";
-const STATUS_API = "http://localhost:5000/api/schemes/admin";
-
+const API_URL = `${API_BASE_URL}/api/schemes/admin/all`;
+const STATUS_API = `${API_BASE_URL}/api/schemes/admin`;
 function AdminSchemes() {
   const navigate = useNavigate();
 

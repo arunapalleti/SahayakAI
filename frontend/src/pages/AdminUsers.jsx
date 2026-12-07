@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./AdminUsers.css";
-
+import API_BASE_URL from "../config/api";
 function AdminUsers() {
   const navigate = useNavigate();
 
@@ -21,7 +21,7 @@ function AdminUsers() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/users",
+        "`${API_BASE_URL}/api/admin/users`",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -66,7 +66,7 @@ function AdminUsers() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        `http://localhost:5000/api/admin/users/${user.id}/status`,
+       `${API_BASE_URL}/api/admin/users/${user.id}/status`,
         {
           method: "PUT",
           headers: {

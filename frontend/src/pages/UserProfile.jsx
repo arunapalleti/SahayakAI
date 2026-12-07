@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import "./UserProfile.css";
-
-const API_URL = "http://localhost:5000/api/auth";
+import API_BASE_URL from "../config/api";
+const API_URL = `${API_BASE_URL}/api/auth`;
 
 function UserProfile() {
   const navigate = useNavigate();

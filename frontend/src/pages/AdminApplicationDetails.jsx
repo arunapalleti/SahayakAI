@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import "./AdminApplicationDetails.css";
-
-const API_URL = "http://localhost:5000/api/admin/applications";
+import API_BASE_URL from "../config/api";
+const API_URL = `${API_BASE_URL}/api/admin/applications`;
 
 function AdminApplicationDetails() {
   const { id } = useParams();

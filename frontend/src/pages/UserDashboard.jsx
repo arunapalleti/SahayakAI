@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import "./UserDashboard.css";
+import API_BASE_URL from "../config/api";
 
 function UserDashboard() {
   const navigate = useNavigate();
@@ -15,7 +16,7 @@ function UserDashboard() {
 
   const user = JSON.parse(localStorage.getItem("user") || "{}");
 
-  const API_URL = "http://localhost:5000/api";
+ const API_URL = `${API_BASE_URL}/api`;
 
   const token = localStorage.getItem("token");
 
@@ -26,7 +27,7 @@ function UserDashboard() {
   const fetchUnreadCount = async () => {
     try {
       const response = await fetch(
-        `${API_URL}/notifications/unread-count`,
+       `${API_BASE_URL}/api`,
         {
           headers: {
             Authorization: `Bearer ${token}`

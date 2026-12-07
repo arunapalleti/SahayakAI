@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import "./EligibilityChecker.css";
+import API_BASE_URL from "../config/api";
 
 // ==========================================
 // COMMON OPTIONS
@@ -835,7 +836,7 @@ function EligibilityChecker() {
       };
 
       const response = await fetch(
-        "http://localhost:5000/api/eligibility/check",
+        "`${API_BASE_URL}/api/eligibility/check`",
         {
           method: "POST",
 

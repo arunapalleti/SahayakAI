@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./AdminSchemeForm.css";
+import API_BASE_URL from "../config/api";
 
 function AdminSchemeForm() {
   const navigate = useNavigate();
@@ -35,7 +36,7 @@ function AdminSchemeForm() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/schemes/admin/add",
+        "`${API_BASE_URL}/api/schemes/admin/add`",
         {
           method: "POST",
           headers: {

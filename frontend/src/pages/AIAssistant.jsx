@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import "./AIAssistant.css";
+import API_BASE_URL from "../config/api";
 
 function AIAssistant() {
   const [language, setLanguage] = useState("English");
@@ -54,7 +55,7 @@ function AIAssistant() {
       setIsSpeaking(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/tts/speak",
+       `${API_BASE_URL}/api/tts/speak`
         {
           method: "POST",
           headers: {
@@ -209,7 +210,7 @@ function AIAssistant() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/ai/chat",
+        `${API_BASE_URL}/api/ai/chat`,
         {
           method: "POST",
           headers: {

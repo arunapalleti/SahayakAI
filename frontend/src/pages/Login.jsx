@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./Auth.css";
-
+import API_BASE_URL from "../config/api";
 function Login() {
   const navigate = useNavigate();
 
@@ -21,50 +21,50 @@ function Login() {
   };
 
   const handleSubmit = async (e) => {
-    e.preventDefault();
+  e.preventDefault();
 
-    try {
-      setLoading(true);
+  setLoading(true);
 
-      const response = await fetch(
-        "http://localhost:5000/api/auth/login",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify(formData)
-        }
-      );
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        alert(data.message || "Login failed.");
-        return;
+  try {
+    const response = await fetch(
+      `${API_BASE_URL}/api/auth/login`,
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(formData)
       }
+    );
 
-      // Save authentication details
-      localStorage.setItem("token", data.token);
-      localStorage.setItem("user", JSON.stringify(data.user));
+    const data = await response.json();
 
-      alert("Login successful! Welcome to Sahayak AI.");
-
-      // Redirect according to account role
-      if (data.user.role === "admin") {
-        navigate("/admin");
-      } else {
-        navigate("/dashboard");
-      }
-
-    } catch (error) {
-      console.error("Login error:", error);
-      alert("Unable to connect to the server. Please try again.");
-
-    } finally {
-      setLoading(false);
+    if (!response.ok) {
+      alert(data.message || "Login failed.");
+      return;
     }
-  };
+
+    // Save authentication details
+    localStorage.setItem("token", data.token);
+    localStorage.setItem("user", JSON.stringify(data.user));
+
+    alert("Login successful! Welcome to Sahayak AI.");
+
+    // Redirect according to account role
+    if (data.user.role === "admin") {
+      navigate("/admin");
+    } else {
+      navigate("/dashboard");
+    }
+
+  } catch (error) {
+    console.error("Login error:", error);
+    alert("Unable to connect to the server. Please try again.");
+
+  } finally {
+    setLoading(false);
+  }
+};
 
   return (
     <div className="auth-page">
