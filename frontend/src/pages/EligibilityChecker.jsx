@@ -834,28 +834,34 @@ function EligibilityChecker() {
         ),
 
       };
+const response = await fetch(
+  `${API_BASE_URL}/api/eligibility/check`,
+  {
+    method: "POST",
 
-      const response = await fetch(
-        "`${API_BASE_URL}/api/eligibility/check`",
-        {
-          method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
 
-          headers: {
-            "Content-Type": "application/json",
-          },
+    body: JSON.stringify(payload),
+  }
+);
 
-          body: JSON.stringify(payload),
-        }
-      );
+const responseText = await response.text();
 
-      const data = await response.json();
+let data = {};
 
-      if (!response.ok) {
-        throw new Error(
-          data.message || "Unable to check eligibility."
-        );
-      }
+try {
+  data = responseText ? JSON.parse(responseText) : {};
+} catch {
+  throw new Error("The server returned an invalid response. Please try again.");
+}
 
+if (!response.ok) {
+  throw new Error(
+    data.message || "Unable to check eligibility."
+  );
+}
       // ======================================
       // READ BACKEND RESPONSE
       // ======================================
